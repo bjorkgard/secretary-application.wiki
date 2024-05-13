@@ -1,5 +1,9 @@
 Här kommer vi att lägga upp de vanligaste frågorna samt svaren
 
+## Allmänt
+### Kan jag dela data med en annan broder
+Nej. All data lagras lokalt på din dator.
+
 ## Rapportering
 ### Måste jag starta rapporteringen själv?
 Ja, eftersom all data lagras på din dator måste applikationen vara igång. När rapporteringen håller på behövs inte applikationen vara igång. Om du använder online-funktionerna så kommer applikationen hämta uppdaterade rapporter med jämna mellanrum när applikationen är igång.
