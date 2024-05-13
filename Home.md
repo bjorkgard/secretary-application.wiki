@@ -1,1 +1,7 @@
-Welcome to the secretary-application wiki!
+### Välkommen till Secretary
+
+Secretary är en applikation för att underlätta arbetet för Sekreteraren i församlingen.
+
+* Håll adresslistan uppdaterad
+* Få hjälp att samla in rapporterna
+* Automatisk ifyllning av registerkort
