@@ -11,6 +11,13 @@ Om du innan rapporteringen startas slagit på online-funktioner under Inställni
 Under Rapportering/Rapportsammanställning ser du den aktuella rapporteringen och det är även här du Avslutar rapporteringen. När du avslutar kommer du automatiskt få en PDF-fil med en sammanställning av månadens rapport.
 
 ### Frågor:
-Kan jag i efterhand slå på online läget?
+
+**Kan man automatisera rapporteringen?**
+
+Nej. Eftersom all data finns lokalt på din dator så måste applikationen vara startad och du behöver trycka på Starta rapporteringen.
+
+
+
+**Kan jag i efterhand slå på online läget?**
 
 Nej. Denna funktion körs när rapporteringen startas.
