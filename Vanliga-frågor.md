@@ -1,5 +1,16 @@
 Här kommer vi att lägga upp de vanligaste frågorna samt svaren
 
+## Rapportering
+### Måste jag starta rapporteringen själv?
+Ja, eftersom all data lagras på din dator måste applikationen vara igång. När rapporteringen håller på behövs inte applikationen vara igång. Om du använder online-funktionerna så kommer applikationen hämta uppdaterade rapporter med jämna mellanrum när applikationen är igång.
+
+### Hur länge lagras data online?
+Förkunnarnas namn och e-postadresser lagras så länge du har en aktiv rapport och om du har slagit på online-funktionerna.
+
+### Kan man separera vänner på Zoom i mötesnärvaron?
+Ja. Du kan göra det genom att lägga till en Språkgrupp som du kallar Zoom under **Inställningar**. Det kommer att göra att du under **Rapportering/Mötesnärvaro** kommer att få en egen rad för Zoom. När du exporterar Mötesnärvaro (S-88) kommer du få ett eget kort för zoom, ett för grundförsamlingen samt ett kort där närvaron har summerats.
+
+
 ## Tekniska frågor
 ### Sparas någon data online?
 Som standard sparas ingen information online förutom ditt namn och e-postadress. Denna data sparas dels för att vi skall kunna kommunicera med användarna om nyheter mm.
