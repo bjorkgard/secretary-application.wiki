@@ -1,8 +1,10 @@
 Här kommer vi att lägga upp de vanligaste frågorna samt svaren
 
 ## Allmänt
-### Kan jag dela data med en annan broder
-Nej. All data lagras lokalt på din dator.
+### Kan flera bröder komma åt församlingens information
+Nej. All data lagras lokalt på din dator. 
+
+Skulle ni byta sekreterare i församlingen kan du skapa en backup och sedan kan den nya sekreteraren ladda in den backupen.
 
 ## Rapportering
 ### Måste jag starta rapporteringen själv?
