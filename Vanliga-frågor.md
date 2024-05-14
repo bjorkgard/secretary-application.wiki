@@ -6,6 +6,9 @@ Nej. All data lagras lokalt på din dator.
 
 Skulle ni byta sekreterare i församlingen kan du skapa en backup och sedan kan den nya sekreteraren ladda in den backupen.
 
+### Det går inte att ladda upp en blankett?
+Det verkar som att blanketterna vi laddar ner från jw.org ibland inte tolkas korrekt. Du kan åtgärda detta själv genom att öppna PDF-filen i t.ex. Acrobat Reader och spara om filen. Då skrivs pdf-informationen om och det går att ladda upp blanketten.
+
 ## Rapportering
 ### Måste jag starta rapporteringen själv?
 Ja, eftersom all data lagras på din dator måste applikationen vara igång. När rapporteringen håller på behövs inte applikationen vara igång. Om du använder online-funktionerna så kommer applikationen hämta uppdaterade rapporter med jämna mellanrum när applikationen är igång.
