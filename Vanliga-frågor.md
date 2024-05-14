@@ -9,6 +9,9 @@ Skulle ni byta sekreterare i församlingen kan du skapa en backup och sedan kan 
 ### Det går inte att ladda upp en blankett?
 Det verkar som att blanketterna vi laddar ner från jw.org ibland inte tolkas korrekt. Du kan åtgärda detta själv genom att öppna PDF-filen i t.ex. Acrobat Reader och spara om filen. Då skrivs pdf-informationen om och det går att ladda upp blanketten.
 
+### Jag ser ingen huvudmeny
+På vissa windows installationer syns inte huvudmenyn. Problemet undersöks och så fort problemet är åtgärdat så släpps det en uppdatering.
+
 ## Rapportering
 ### Måste jag starta rapporteringen själv?
 Ja, eftersom all data lagras på din dator måste applikationen vara igång. När rapporteringen håller på behövs inte applikationen vara igång. Om du använder online-funktionerna så kommer applikationen hämta uppdaterade rapporter med jämna mellanrum när applikationen är igång.
