@@ -9,8 +9,12 @@ Skulle ni byta sekreterare i församlingen kan du skapa en backup och sedan kan 
 ### Det går inte att ladda upp en blankett?
 Det verkar som att blanketterna vi laddar ner från jw.org ibland inte tolkas korrekt. Du kan åtgärda detta själv genom att öppna PDF-filen i t.ex. Acrobat Reader och spara om filen. Då skrivs pdf-informationen om och det går att ladda upp blanketten.
 
-### Jag ser ingen huvudmeny
-På vissa windows installationer syns inte huvudmenyn. Problemet undersöks och så fort problemet är åtgärdat så släpps det en uppdatering.
+## Pionjärer/Hjälppionjärer
+### Hur lägger man till en hjälppionjnär?
+På Startsidan finns det en ruta med rubriken **Hjälppionjärer**. I den rutan finns det en knapp *Lägg till*, när man klickar på den kan man välja en förkunnare och månad.
+
+### Hur lägger man till en kontinuerlig hjälppionjär?
+Gå till listan med alla förkunnare. Klicka på symbolen med 3 prickar längst ut till höger på den förkunnare det gäller. Välj Händelse, sedan kan du välja datum och *Börjar som Kontinuerlig hjälppionjär*. 
 
 ## Rapportering
 ### Måste jag starta rapporteringen själv?
