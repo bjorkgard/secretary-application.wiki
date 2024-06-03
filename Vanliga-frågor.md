@@ -23,6 +23,11 @@ Ja, eftersom all data lagras på din dator måste applikationen vara igång. Nä
 ### Hur länge lagras data online?
 Förkunnarnas namn och e-postadresser lagras så länge du har en aktiv rapport och om du har slagit på online-funktionerna.
 
+### Förkunnaren får inget mail?
+Skicka ett meddelande till jwapp.info@gmail.com med förkunnarens e-postadress så kontrollerar vi om det har hänt något med utskicket.
+
+Vissa e-postleverantörer (läs Microsoft, @hotmail.com, @live.se) kan ibland hindra mailen från att nå användaren. Ett förslag är då att göra e-postadressen do.not.reply@jwapp.info till en [Betrodd användare](https://support.microsoft.com/sv-se/office/betrodda-avsändare-i-outlook-com-470d4ee6-e3b6-402b-8cd9-a6f00eda7339).
+
 ### Kan man separera vänner på Zoom i mötesnärvaron?
 Ja. Du kan göra det genom att lägga till en Språkgrupp som du kallar Zoom under **Inställningar**. Det kommer att göra att du under **Rapportering/Mötesnärvaro** kommer att få en egen rad för Zoom. När du exporterar Mötesnärvaro (S-88) kommer du få ett eget kort för zoom, ett för grundförsamlingen samt ett kort där närvaron har summerats.
 
